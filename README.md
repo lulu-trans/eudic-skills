@@ -1,3 +1,5 @@
+<p align="center">简体中文 · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="docs/images/eudic-icon.svg" width="60" height="60" alt="欧路词典图标" />
 </p>
